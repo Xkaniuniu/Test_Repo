@@ -1,0 +1,293 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="1733" dy="2283" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aM9ryv3xv72pqoxQDRHE-5" value="R52 Core1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" parent="1" vertex="1">
+          <mxGeometry x="220" y="40" width="100" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="aM9ryv3xv72pqoxQDRHE-6" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" parent="aM9ryv3xv72pqoxQDRHE-5" vertex="1">
+          <mxGeometry x="45" y="80" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-11" value="数据采样" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="aM9ryv3xv72pqoxQDRHE-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="57" y="140" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="87" y="170" />
+            </Array>
+            <mxPoint x="62" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aM9ryv3xv72pqoxQDRHE-7" value="周期性采样数据队列" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" parent="1" edge="1">
+          <mxGeometry y="14" relative="1" as="geometry">
+            <mxPoint x="95" y="251" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="180" y="251" />
+            </Array>
+            <mxPoint x="265" y="251" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-156" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="aM9ryv3xv72pqoxQDRHE-7">
+          <mxGeometry x="0.3961" relative="1" as="geometry">
+            <mxPoint x="-34" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3N4SO-5YDb0WpcLiLCj--1" value="A55 Core0" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" parent="1" vertex="1">
+          <mxGeometry x="400" y="40" width="100" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="3N4SO-5YDb0WpcLiLCj--2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" parent="3N4SO-5YDb0WpcLiLCj--1" vertex="1">
+          <mxGeometry x="45" y="80" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-1" value="周期性采样数据队列" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry y="14" relative="1" as="geometry">
+            <mxPoint x="275" y="251" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="360" y="251" />
+            </Array>
+            <mxPoint x="445" y="251" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-159" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-1">
+          <mxGeometry x="0.1854" y="-1" relative="1" as="geometry">
+            <mxPoint x="-16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-2" value="R52 Core1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="100" height="270" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-3" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-2">
+          <mxGeometry x="45" y="80" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-5" value="数据采样" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="BvFoFVTTY6__E0J63cGV-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="57" y="140" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="87" y="170" />
+            </Array>
+            <mxPoint x="62" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-69" value="导出到U盘" style="html=1;rounded=1;absoluteArcSize=1;arcSize=80;whiteSpace=wrap;fontSize=11;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="871" y="40" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-71" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.fire_tv_stick;fillColor=#FAE5C7;rotation=-180;labelBackgroundColor=none;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="1001" y="39" width="85.5" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-79" value="写日志文件" style="html=1;rounded=1;absoluteArcSize=1;arcSize=80;whiteSpace=wrap;fontSize=11;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="550" y="44" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-80" value="" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=blockThin;endFill=1;startArrow=none;rounded=0;startFill=0;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" source="BvFoFVTTY6__E0J63cGV-79" parent="1">
+          <mxGeometry width="180" relative="1" as="geometry">
+            <mxPoint x="680" y="59" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-98" value="日志文件" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="680" y="20" width="140" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="BvFoFVTTY6__E0J63cGV-98">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="190.00000000000023" y="35" as="targetPoint" />
+            <mxPoint x="140" y="35" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-99" value="RCD" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-98">
+          <mxGeometry y="26" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-100" value="EVT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-98">
+          <mxGeometry y="52" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-106" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="551.0000000000002" y="60" as="targetPoint" />
+            <mxPoint x="501" y="60" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-112" value="R52 Core0" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="40" y="519" width="100" height="241" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-113" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-112">
+          <mxGeometry x="45" y="70" width="10" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-115" value="R52 Core1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="220" y="519" width="100" height="241" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-121" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-115">
+          <mxGeometry x="45" y="70" width="10" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-118" value="R52 Core1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="400" y="519" width="100" height="241" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-119" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-118">
+          <mxGeometry x="45" y="65" width="10" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-124" value="周期性采样数据" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry x="0.2857" y="10" relative="1" as="geometry">
+            <mxPoint x="95" y="737" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="185" y="737" />
+            </Array>
+            <mxPoint x="445" y="737" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-163" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-124">
+          <mxGeometry x="-0.0019" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-125" value="周期性采样数据" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry y="9" relative="1" as="geometry">
+            <mxPoint x="275" y="678" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="360" y="678" />
+            </Array>
+            <mxPoint x="445" y="678" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-161" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-125">
+          <mxGeometry x="0.13" relative="1" as="geometry">
+            <mxPoint x="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-126" value="数据采样" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="276" y="620" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="306" y="650" />
+            </Array>
+            <mxPoint x="281" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-127" value="数据采样" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="96" y="620" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="126" y="650" />
+            </Array>
+            <mxPoint x="101" y="650" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-129" value="写日志文件" style="html=1;rounded=1;absoluteArcSize=1;arcSize=80;whiteSpace=wrap;fontSize=11;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="550" y="519" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-130" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="551.0000000000002" y="535" as="targetPoint" />
+            <mxPoint x="501" y="535" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-131" value="" style="edgeStyle=entityRelationEdgeStyle;html=1;endArrow=blockThin;endFill=1;startArrow=none;rounded=0;startFill=0;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry width="180" relative="1" as="geometry">
+            <mxPoint x="680" y="533.58" as="targetPoint" />
+            <mxPoint x="630" y="533.58" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-146" value="日志文件" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;labelBackgroundColor=none;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="680" y="469" width="140" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-147" value="&lt;b&gt;R0&lt;/b&gt; RCD" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-146">
+          <mxGeometry y="26" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-148" value="&lt;b&gt;R0&lt;/b&gt; EVT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-146">
+          <mxGeometry y="52" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-149" value="&lt;b&gt;R1&lt;/b&gt; RCD" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-146">
+          <mxGeometry y="78" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-150" value="&lt;b&gt;R1&lt;/b&gt; EVT" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;labelBackgroundColor=none;fontColor=#143642;" vertex="1" parent="BvFoFVTTY6__E0J63cGV-146">
+          <mxGeometry y="104" width="140" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-151" value="导出到U盘" style="html=1;rounded=1;absoluteArcSize=1;arcSize=80;whiteSpace=wrap;fontSize=11;labelBackgroundColor=none;fillColor=#FAE5C7;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="871" y="519" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-152" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="871.0000000000002" y="535" as="targetPoint" />
+            <mxPoint x="821" y="535" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-153" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.fire_tv_stick;fillColor=#FAE5C7;rotation=-180;labelBackgroundColor=none;strokeColor=#0F8B8D;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="1001" y="517.5" width="85.5" height="33" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-168" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="245" y="-80" width="50" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-209" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=classic;strokeColor=#00BEF2;rounded=0;fontColor=#143642;fillColor=#FAE5C7;curved=0;endFill=1;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="270" y="34" as="targetPoint" />
+            <mxPoint x="270" y="-26" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-210" value="&lt;font style=&quot;color: rgb(0, 190, 242);&quot;&gt;&lt;b&gt;伺服客户端控制日志记录状态&lt;/b&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-209">
+          <mxGeometry x="-0.0944" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-211" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;elbow=horizontal;curved=0;strokeColor=#A8201A;fontColor=#143642;fillColor=#FAE5C7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265.0000000000001" y="140.125" as="sourcePoint" />
+            <mxPoint x="95.00000000000011" y="140.125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-212" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-211">
+          <mxGeometry x="-0.0506" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-214" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;日志记录控制状态&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="140" y="108" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-215" value="" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.computer;pointerEvents=1;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="244" y="399" width="50" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-216" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;verticalAlign=bottom;endArrow=classic;strokeColor=#00BEF2;rounded=0;fontColor=#143642;fillColor=#FAE5C7;curved=0;endFill=1;strokeWidth=4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="269" y="513" as="targetPoint" />
+            <mxPoint x="269" y="453" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-217" value="&lt;font style=&quot;color: rgb(0, 190, 242);&quot;&gt;&lt;b&gt;伺服客户端控制日志记录状态&lt;/b&gt;&lt;/font&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-216">
+          <mxGeometry x="-0.0944" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-218" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;elbow=horizontal;curved=0;strokeColor=#A8201A;fontColor=#143642;fillColor=#FAE5C7;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="265" y="602.125" as="sourcePoint" />
+            <mxPoint x="95" y="602.125" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-219" value="&lt;b&gt;&lt;font style=&quot;color: rgb(255, 51, 255);&quot;&gt;核间通信&lt;/font&gt;&lt;/b&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];strokeColor=#0F8B8D;fontColor=#143642;fillColor=#FAE5C7;" vertex="1" connectable="0" parent="BvFoFVTTY6__E0J63cGV-218">
+          <mxGeometry x="-0.0506" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-220" value="&lt;div style=&quot;text-align: center;&quot;&gt;&lt;span style=&quot;background-color: transparent; font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&lt;font color=&quot;#000000&quot;&gt;日志记录控制状态&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" style="text;whiteSpace=wrap;html=1;fontColor=#143642;" vertex="1" parent="1">
+          <mxGeometry x="139.9999999999999" y="570" width="90" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-222" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1001.0000000000002" y="55.08" as="targetPoint" />
+            <mxPoint x="951" y="55.08" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-223" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=1 2;labelBackgroundColor=none;strokeColor=#A8201A;fontColor=default;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1001.0000000000002" y="533.58" as="targetPoint" />
+            <mxPoint x="951" y="533.58" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-224" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;strokeColor=#0F8B8D;fontColor=#143642;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="-100" width="1090" height="430" as="geometry" />
+        </mxCell>
+        <mxCell id="BvFoFVTTY6__E0J63cGV-225" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;strokeColor=#0F8B8D;fontColor=#143642;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="20" y="380" width="1090" height="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
